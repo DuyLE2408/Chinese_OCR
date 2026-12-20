@@ -1,0 +1,32 @@
+# Cấu hình chạy baseline: PP-OCRv6 gốc, chỉ nhận dạng (recognition) trên ảnh dòng đã cắt.
+# Chạy:  python run_baseline.py --config baseline_config.yaml
+
+# --- Mô hình (checkpoint gốc, không fine-tune) ---
+# Tên mô hình trong thư viện paddleocr (>= 3.x). Các cỡ: PP-OCRv6_tiny_rec, PP-OCRv6_small_rec, PP-OCRv6_medium_rec
+model_name: PP-OCRv6_medium_rec
+
+# --- Dữ liệu ---
+lines_root: /content/lines                         # gốc của đường dẫn ảnh trong manifest
+manifest: /content/drive/MyDrive/M5HisDoc_manifests/manifest_test.jsonl
+subsets: [R, H]                                    # chạy cả Regular và Hard
+
+# --- Tiền xử lý dòng dọc ---
+# none = giữ nguyên | ccw = xoay 90 độ ngược chiều kim đồng hồ | cw = xoay cùng chiều kim đồng hồ
+# Chỉ xoay khi cao/rộng >= rotate_threshold.
+# LƯU Ý: giá trị này PHẢI chốt bằng `--calibrate` trên tập val, rồi cập nhật tại đây.
+rotate: ccw
+rotate_threshold: 1.5
+
+# --- Suy luận ---
+batch_size: 32
+# Số dòng lấy mẫu cố định (seed 0) cho MỖI subset R/H, dùng chung bộ dòng cho R và H.
+# 0 = chạy toàn bộ test. Trên CPU nên dùng mẫu (ước lượng ~1,5 giây/dòng với medium).
+# Nếu dùng mẫu, TV3 chỉ chấm trên các mẫu trong <output>_sample_manifest.jsonl.
+sample_per_subset: 2000
+
+# --- Đầu ra ---
+output: /content/drive/MyDrive/M5HisDoc_manifests/ppocrv6_baseline.jsonl   # {"sample_id","pred","score"}
+
+# --- Chọn cách xoay (chỉ dùng với --calibrate, dùng tập val, KHÔNG dùng test) ---
+val_manifest: /content/drive/MyDrive/M5HisDoc_manifests/manifest_val.jsonl
+calibrate_lines: 500
