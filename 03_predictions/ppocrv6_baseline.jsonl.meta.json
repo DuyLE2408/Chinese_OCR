@@ -1,0 +1,37 @@
+{
+  "runs": [
+    {
+      "started": "2026-12-20 12:09:52",
+      "samples": 30,
+      "errors": 0,
+      "seconds": 53.0
+    },
+    {
+      "started": "2026-12-20 12:14:59",
+      "samples": 3970,
+      "errors": 0,
+      "seconds": 5712.7
+    }
+  ],
+  "config": {
+    "model_name": "PP-OCRv6_medium_rec",
+    "lines_root": "/content/lines",
+    "manifest": "/content/drive/MyDrive/M5HisDoc_manifests/manifest_test.jsonl",
+    "subsets": [
+      "R",
+      "H"
+    ],
+    "rotate": "ccw",
+    "rotate_threshold": 1.5,
+    "batch_size": 32,
+    "sample_per_subset": 2000,
+    "output": "/content/drive/MyDrive/M5HisDoc_manifests/ppocrv6_baseline.jsonl",
+    "val_manifest": "/content/drive/MyDrive/M5HisDoc_manifests/manifest_val.jsonl",
+    "calibrate_lines": 500
+  },
+  "versions": {
+    "paddleocr": "3.8.0",
+    "paddlepaddle": "3.3.1",
+    "opencv": "4.10.0"
+  }
+}
