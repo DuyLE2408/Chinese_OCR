@@ -1,0 +1,24 @@
+{
+  "n_lines": 500,
+  "results": {
+    "none": {
+      "CER": 0.983632247954031,
+      "exact_match": 0.082,
+      "errors": 0,
+      "seconds": 165.0
+    },
+    "ccw": {
+      "CER": 0.21399965174995647,
+      "exact_match": 0.26,
+      "errors": 0,
+      "seconds": 767.8
+    },
+    "cw": {
+      "CER": 0.980846247605781,
+      "exact_match": 0.04,
+      "errors": 0,
+      "seconds": 778.4
+    }
+  },
+  "best": "ccw"
+}

@@ -1,0 +1,14 @@
+{"sample_id": "H_image_215_011", "image": "train/H/images/image_215_011.png", "label": "", "subset": "H", "split": "train", "page_id": "image_215", "line_id": "011", "reason": "nhãn rỗng"}
+{"sample_id": "H_image_3294_035", "image": "train/H/images/image_3294_035.png", "label": "###", "subset": "H", "split": "train", "page_id": "image_3294", "line_id": "035", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "H_image_3769_090", "image": "train/H/images/image_3769_090.png", "label": "###", "subset": "H", "split": "train", "page_id": "image_3769", "line_id": "090", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "H_image_823_011", "image": "train/H/images/image_823_011.png", "label": "", "subset": "H", "split": "train", "page_id": "image_823", "line_id": "011", "reason": "nhãn rỗng"}
+{"sample_id": "R_image_215_011", "image": "train/R/images/image_215_011.png", "label": "", "subset": "R", "split": "train", "page_id": "image_215", "line_id": "011", "reason": "nhãn rỗng"}
+{"sample_id": "R_image_3294_035", "image": "train/R/images/image_3294_035.png", "label": "###", "subset": "R", "split": "train", "page_id": "image_3294", "line_id": "035", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "R_image_3769_090", "image": "train/R/images/image_3769_090.png", "label": "###", "subset": "R", "split": "train", "page_id": "image_3769", "line_id": "090", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "R_image_823_011", "image": "train/R/images/image_823_011.png", "label": "", "subset": "R", "split": "train", "page_id": "image_823", "line_id": "011", "reason": "nhãn rỗng"}
+{"sample_id": "H_image_3160_009", "image": "val_test/lines/test/H/images/image_3160_009.png", "label": "###", "subset": "H", "split": "test", "page_id": "image_3160", "line_id": "009", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "R_image_3160_009", "image": "val_test/lines/test/R/images/image_3160_009.png", "label": "###", "subset": "R", "split": "test", "page_id": "image_3160", "line_id": "009", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "H_image_1577_058", "image": "val_test/lines/val/H/images/image_1577_058.png", "label": "###", "subset": "H", "split": "val", "page_id": "image_1577", "line_id": "058", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "H_image_1577_060", "image": "val_test/lines/val/H/images/image_1577_060.png", "label": "###", "subset": "H", "split": "val", "page_id": "image_1577", "line_id": "060", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "R_image_1577_058", "image": "val_test/lines/val/R/images/image_1577_058.png", "label": "###", "subset": "R", "split": "val", "page_id": "image_1577", "line_id": "058", "reason": "nhãn bỏ qua (###)"}
+{"sample_id": "R_image_1577_060", "image": "val_test/lines/val/R/images/image_1577_060.png", "label": "###", "subset": "R", "split": "val", "page_id": "image_1577", "line_id": "060", "reason": "nhãn bỏ qua (###)"}

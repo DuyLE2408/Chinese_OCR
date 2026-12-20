@@ -1,0 +1,46 @@
+== 1. Chia tập theo split_*.txt ==
+train: 2000 trang
+val  : 1000 trang
+test : 1000 trang
+OK : train ∩ val = rỗng
+OK : train ∩ test = rỗng
+OK : val ∩ test = rỗng
+
+== 2. Các labels.jsonl tìm thấy ==
+  train/H/labels.jsonl
+  train/R/labels.jsonl
+  val_test/lines/test/H/labels.jsonl
+  val_test/lines/test/R/labels.jsonl
+  val_test/lines/val/H/labels.jsonl
+  val_test/lines/val/R/labels.jsonl
+
+== 3. Số lượng mẫu (dòng) và trang ==
+split         dòng H       trang H        dòng R       trang R
+train         101366          2000        101366          2000
+val            49365          1000         49365          1000
+test           51174          1000         51174          1000
+Tổng: 403810 mẫu hợp lệ
+
+== 4. Kiểm tra nhất quán R/H và thiếu trang ==
+OK : train đủ trang so với split_train.txt
+OK : val đủ trang so với split_val.txt
+OK : test đủ trang so với split_test.txt
+Mẫu bị loại: nhãn rỗng=4, nhãn bỏ qua (###)=10
+
+== 5. Kiểm tra ảnh (lấy mẫu) ==
+Đã mở thử 2000 ảnh, lỗi: 0
+  test /H: dòng dọc (cao > rộng) = 94.0%
+  test /R: dòng dọc (cao > rộng) = 95.4%
+  train/H: dòng dọc (cao > rộng) = 89.1%
+  train/R: dòng dọc (cao > rộng) = 94.8%
+  val  /H: dòng dọc (cao > rộng) = 97.0%
+  val  /R: dòng dọc (cao > rộng) = 95.9%
+  Nếu tỉ lệ dòng dọc cao, hãy xem lại crop_lines.py có dùng --rotate không (PP-OCR nhận dạng ảnh ngang).
+
+== 6. Ký tự ngoài char_dict.txt ==
+train: 1 ký tự lạ, chiếm 0.211% tổng ký tự; phổ biến nhất: [('#', 4550)]
+val  : 1 ký tự lạ, chiếm 0.205% tổng ký tự; phổ biến nhất: [('#', 2305)]
+test : 1 ký tự lạ, chiếm 0.138% tổng ký tự; phổ biến nhất: [('#', 1504)]
+
+Kết luận: OK, không có vấn đề
+Thời gian chạy prepare_data: 57.4 giây
