@@ -1,0 +1,8 @@
+{"sample_id": "H_image_2000_004", "pred": "史记夏后氏之衰也", "score": 0.938}
+{"sample_id": "H_image_2000_015", "pred": "富辰", "score": 0.99}
+{"sample_id": "H_image_2000_016", "pred": "引", "score": 0.73}
+{"sample_id": "H_image_2000_020", "pred": "###", "score": 0.5}
+{"sample_id": "R_image_2000_004", "pred": "中文OCR测试", "score": 0.9}
+{"sample_id": "R_image_2000_015", "pred": "深度學習模式", "score": 0.85}
+{"sample_id": "R_image_2000_016", "pred": "", "score": 0.0}
+{"sample_id": "R_image_2000_020", "pred": "Hello 世界", "score": 0.95}

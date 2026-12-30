@@ -1,0 +1,11 @@
+method,id,split,S,D,I,N,AR(%),ref,hyp
+pred_baseline,img_0001,H,2,0,0,7,71.43,中文OCR測試,中文OCR测试
+pred_baseline,img_0002,H,1,0,0,6,83.33,深度學習模型,深度學習模式
+pred_baseline,img_0003,H,0,1,0,4,75.00,香港大學,香港大
+pred_baseline,img_0004,R,0,0,0,8,100.00,Hello 世界,Hello 世界
+pred_baseline,img_0005,R,2,0,0,4,50.00,圖像識別,图像识別
+pred_proposed,img_0001,H,0,0,0,7,100.00,中文OCR測試,中文OCR測試
+pred_proposed,img_0002,H,0,0,0,6,100.00,深度學習模型,深度學習模型
+pred_proposed,img_0003,H,0,0,0,4,100.00,香港大學,香港大學
+pred_proposed,img_0004,R,0,0,0,8,100.00,Hello 世界,Hello 世界
+pred_proposed,img_0005,R,0,0,0,4,100.00,圖像識別,圖像識別

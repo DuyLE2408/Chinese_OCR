@@ -1,0 +1,17 @@
+method,id,split,S,D,I,N,AR(%),ref,hyp
+pred_baseline_sample,H_image_2000_004,H,0,0,0,8,100.00,史记夏后氏之衰也,史记夏后氏之衰也
+pred_baseline_sample,H_image_2000_015,H,0,0,0,2,100.00,富辰,富辰
+pred_baseline_sample,H_image_2000_016,H,0,1,0,2,50.00,引信,引
+pred_baseline_sample,H_image_2000_020,H,0,0,0,3,100.00,###,###
+pred_baseline_sample,R_image_2000_004,R,2,0,0,7,71.43,中文OCR測試,中文OCR测试
+pred_baseline_sample,R_image_2000_015,R,1,0,0,6,83.33,深度學習模型,深度學習模式
+pred_baseline_sample,R_image_2000_016,R,0,0,0,0,100.00,,
+pred_baseline_sample,R_image_2000_020,R,0,0,0,8,100.00,Hello 世界,Hello 世界
+pred_proposed_sample,H_image_2000_004,H,0,0,0,8,100.00,史记夏后氏之衰也,史记夏后氏之衰也
+pred_proposed_sample,H_image_2000_015,H,0,0,0,2,100.00,富辰,富辰
+pred_proposed_sample,H_image_2000_016,H,0,0,0,2,100.00,引信,引信
+pred_proposed_sample,H_image_2000_020,H,0,0,0,3,100.00,###,###
+pred_proposed_sample,R_image_2000_004,R,0,0,0,7,100.00,中文OCR測試,中文OCR測試
+pred_proposed_sample,R_image_2000_015,R,0,0,0,6,100.00,深度學習模型,深度學習模型
+pred_proposed_sample,R_image_2000_016,R,0,0,0,0,100.00,,
+pred_proposed_sample,R_image_2000_020,R,0,0,0,8,100.00,Hello 世界,Hello 世界

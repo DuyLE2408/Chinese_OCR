@@ -1,0 +1,8 @@
+{"sample_id": "H_image_2000_004", "image": "val_test/lines/test/H/images/image_2000_004.png", "label": "史记夏后氏之衰也", "subset": "H", "split": "test", "page_id": "image_2000", "line_id": "004"}
+{"sample_id": "H_image_2000_015", "image": "val_test/lines/test/H/images/image_2000_015.png", "label": "富辰", "subset": "H", "split": "test", "page_id": "image_2000", "line_id": "015"}
+{"sample_id": "H_image_2000_016", "image": "val_test/lines/test/H/images/image_2000_016.png", "label": "引信", "subset": "H", "split": "test", "page_id": "image_2000", "line_id": "016"}
+{"sample_id": "H_image_2000_020", "image": "val_test/lines/test/H/images/image_2000_020.png", "label": "###", "subset": "H", "split": "test", "page_id": "image_2000", "line_id": "020"}
+{"sample_id": "R_image_2000_004", "image": "val_test/lines/test/R/images/image_2000_004.png", "label": "中文OCR測試", "subset": "R", "split": "test", "page_id": "image_2000", "line_id": "004"}
+{"sample_id": "R_image_2000_015", "image": "val_test/lines/test/R/images/image_2000_015.png", "label": "深度學習模型", "subset": "R", "split": "test", "page_id": "image_2000", "line_id": "015"}
+{"sample_id": "R_image_2000_016", "image": "val_test/lines/test/R/images/image_2000_016.png", "label": "", "subset": "R", "split": "test", "page_id": "image_2000", "line_id": "016"}
+{"sample_id": "R_image_2000_020", "image": "val_test/lines/test/R/images/image_2000_020.png", "label": "Hello 世界", "subset": "R", "split": "test", "page_id": "image_2000", "line_id": "020"}

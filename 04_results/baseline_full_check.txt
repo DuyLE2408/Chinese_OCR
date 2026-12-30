@@ -1,0 +1,13 @@
+Kiểm tra file: 03_predictions\ppocrv6_baseline_full.jsonl
+======================================================================
+Tổng dòng         : 102348
+Mẫu hợp lệ        : 102348
+  - H             : 51174
+  - R             : 51174
+  - dự đoán rỗng : 781
+  - id trùng      : 0
+  - id sai mẫu    : 0
+  - score ngoài [0,1]: 0
+
+NHẬN XÉT:
+  OK -- không phát hiện vấn đề nào.

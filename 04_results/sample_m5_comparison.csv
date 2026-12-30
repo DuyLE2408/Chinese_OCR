@@ -1,0 +1,7 @@
+method,split,num_samples,S,D,I,N,AR(%),empty_gt_skipped
+pred_baseline_sample,ALL,8,3,1,0,36,88.89,1
+pred_baseline_sample,H,4,0,1,0,15,93.33,0
+pred_baseline_sample,R,4,3,0,0,21,85.71,1
+pred_proposed_sample,ALL,8,0,0,0,36,100.00,1
+pred_proposed_sample,H,4,0,0,0,15,100.00,0
+pred_proposed_sample,R,4,0,0,0,21,100.00,1
